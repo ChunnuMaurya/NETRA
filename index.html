@@ -39,25 +39,121 @@
         <section class="rstatus-grid">
             <article class="rstatus-card">
                 <span>ROVER ONLINE</span>
-                <h2 id="online-count">6 / 6</h2>
+                <h2 id="online-count">8 / 8</h2>
                 <p>Active rover units</p>
             </article>
             <article class="rstatus-card">
                 <span>AVERAGE BATTERY</span>
-                <h2 id="average-battery">80%</h2>
+                <h2 id="average-battery">90%</h2>
                 <p>Fleet battery level</p>
             </article>
             <article class="rstatus-card">
                 <span>OPEN ALERTS</span>
-                <h2 id="alert-count">0</h2>
+                <h2 id="alert-count">2</h2>
                 <p>Requires attention</p>
             </article>
             <article class="rstatus-card">
                 <span>DISTANCE TODAY</span>
-                <h2 id="distance">14.3 km</h2>
+                <h2 id="distance">18.18 Km</h2>
                 <p>Total simulated distance</p>
             </article>
         </section>
+<!--Monitoring Dashboard-->
+        <section id="dashboard" class="section-heading">
+            <div>
+                <h2>Fleet Overview</h2>
+                <p>Monitor all campus rover activities</p>
+            </div>
+            <span class="live-tag">● LIVE MONITORING</span>
+        </section>
+        <!--Fleet Table Data for management & monitoring-->
+        <section class="panel" id="fleet">
+            <div class="panel-title">
+                <div>
+                    <h2>Fleet Management</h2>
+                    <p>Campus rover information</p>
+                </div>
+                <input type="search" 
+                id="rover-search" 
+                placeholder="Search rover or zone..." 
+                aria-label="Search rover or zone">
+            </div>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rover ID</th>
+                            <th>Zone</th>
+                            <th>Status</th>
+                            <th>Battery</th>
+                            <th>Temprature</th>
+                            <th>Sonar Distance</th>
+                            <th>Speed</th>
+                        </tr>
+                    </thead>
+                    <tbody id="fleet-body">
+                        <tr class="selected-row">
+                            <td>R-01</td>
+                            <td>Library</td>
+                            <td class="Online-status">Online</td>
+                            <td>90%</td>
+                            <td>32°C</td>
+                            <td>100 cm</td>
+                            <td>1.6 m/s</td>
+                        </tr>
+                        <tr>
+                            <td>R-02</td>
+                            <td>Admin Block</td>
+                            <td class="Online-status">Online</td>
+                            <td>88%</td>
+                            <td>34°C</td>
+                            <td>99 cm</td>
+                            <td>0.9 m/s</td>
+                        </tr>
+                        <tr>
+                            <td>R-03</td>
+                            <td>R&amp;D Block</td>
+                            <td class="Online-status">Online</td>
+                            <td>65%</td>
+                            <td>37°C</td>
+                            <td>155 cm</td>
+                            <td>1.6 m/s</td>
+                        </tr>
+                        <tr>
+                            <td>R-04</td>
+                            <td>Hostel Gate</td>
+                            <td class="Online-status">Online</td>
+                            <td>74%</td>
+                            <td>39°C</td>
+                            <td>160 cm</td>
+                            <td>1.9 m/s</td>
+                        </tr>
+                        <tr>
+                            <td>R-05</td>
+                            <td>Food Court</td>
+                            <td class="Online-status">Online</td>
+                            <td>95%</td>
+                            <td>41°C</td>
+                            <td>113 cm</td>
+                            <td>0.5 m/s</td>
+                        </tr>
+                        <tr>
+                            <td>R-06</td>
+                            <td>Sports Arena</td>
+                            <td class="Online-status">Online</td>
+                            <td>49%</td>
+                            <td>40°C</td>
+                            <td>166 cm</td>
+                            <td>1.9 m/s</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="table-note">
+                Sample rover data for layout demonstration
+            </p>
+        </section>
+
     </main>
     <script src="script.js"></script>
 </body>
